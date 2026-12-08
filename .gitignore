@@ -1,0 +1,27 @@
+
+# Private database
+soilcare.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded soil reports
+reports/
+*.pdf
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets and credentials
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
